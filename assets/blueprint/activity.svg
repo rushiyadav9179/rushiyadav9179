@@ -1,19 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="78" viewBox="0 0 960 78" role="img" aria-labelledby="title">
-  <title id="title">Browse my GitHub repositories by recent activity</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub contributions by week, 2026-10-03 to 2026-12-25</title>
+  <desc id="desc">51 contributions on 15 of 84 days. Weekly counts from oldest to newest: 0, 3, 2, 7, 2, 7, 4, 0, 3, 13, 10, 0.</desc>
   <defs>
-    <pattern id="grid" width="52" height="26" patternUnits="userSpaceOnUse">
-      <path d="M0 0L52 26M52 0L0 26" stroke="#184276" fill="none" opacity=".6"/>
+    <linearGradient id="blue" x2="0" y2="1">
+      <stop stop-color="#93deff"/><stop offset="1" stop-color="#246cee"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#163660" opacity=".55" fill="none"/>
     </pattern>
-    <linearGradient id="fade"><stop stop-color="#0a1b32"/><stop offset=".58" stop-color="#0a1b32"/><stop offset="1" stop-color="#0a1b32" stop-opacity="0"/></linearGradient>
   </defs>
-  <rect width="960" height="78" rx="8" fill="#0a1b32"/>
-  <rect width="960" height="78" rx="8" fill="url(#grid)"/>
-  <rect width="960" height="78" rx="8" fill="url(#fade)"/>
-  <rect x="1" y="1" width="958" height="76" rx="8" fill="none" stroke="#294d78" stroke-width="2"/>
-  <g transform="translate(27 24)" stroke="#75bdff" fill="none" stroke-width="2.2">
-    <rect width="24" height="28" x="0" y="0" rx="3"/>
-    <path d="M6 6h11M6 11h7M0 21h24M6 24v8l4-2 4 2v-8" fill="#0a1b32"/>
+  <style>
+    @keyframes rise {from {transform:scaleY(0)} to {transform:scaleY(1)}}
+    @media (prefers-reduced-motion:no-preference) {
+      .bar {transform-origin:0 174px; animation:rise .55s ease-out both}
+    }
+  </style>
+  <rect x="1" y="1" width="958" height="218" rx="10" fill="#08182c" stroke="#2d517e" stroke-width="2"/>
+  <rect width="960" height="220" rx="10" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#e9f6ff">
+    <text x="31" y="43" font-weight="bold" font-size="25">GitHub activity</text>
+    <text x="29" y="113" font-size="59" font-weight="bold">51</text>
+    <text x="32" y="144" font-size="21" fill="#87c7ff">contributions in 12 weeks</text>
+    <text x="32" y="190" font-size="20" fill="#b2cce7">15 active days out of 84</text>
+    <path d="M320 25V195" stroke="#284769"/>
+    <text x="355" y="37" font-size="18" fill="#bad9ff">Weekly contributions</text>
+    <path d="M902 39L918 23M905 23H918V36" stroke="#86c9ff" stroke-width="2" fill="none"/>
+    <g>
+      <title>2026-10-03 to 2026-10-09: 0 contributions</title>
+      <rect x="356" y="76" width="30" height="98" rx="4" fill="#122946"/>
+      <rect class="bar" x="356" y="174" width="30" height="0" rx="4" fill="url(#blue)" style="animation-delay:0ms"/>
+      
+    </g>
+    <g>
+      <title>2026-10-10 to 2026-10-16: 3 contributions</title>
+      <rect x="404" y="76" width="30" height="98" rx="4" fill="#122946"/>
+      <rect class="bar" x="404" y="151" width="30" height="23" rx="4" fill="url(#blue)" style="animation-delay:45ms"/>
+      <text x="419" y="143" text-anchor="middle" font-size="16" fill="#deefff">3</text>
+    </g>
+    <g>
+      <title>2026-10-17 to 2026-10-23: 2 contributions</title>
+      <rect x="452" y="76" width="30" height="98" rx="4" fill="#122946"/>
+      <rect class="bar" x="452" y="159" width="30" height="15" rx="4" fill="url(#blue)" style="animation-delay:90ms"/>
+      <text x="467" y="151" text-anchor="middle" font-size="16" fill="#deefff">2</text>
+    </g>
+    <g>
+      <title>2026-10-24 to 2026-10-30: 7 contributions</title>
+      <rect x="500" y="76" width="30" height="98" rx="4" fill="#122946"/>
+      <rect class="bar" x="500" y="121" width="30" height="53" rx="4" fill="url(#blue)" style="animation-delay:135ms"/>
+      <text x="515" y="113" text-anchor="middle" font-size="16" fill="#deefff">7</text>
+    </g>
+    <g>
+      <title>2026-10-31 to 2026-11-06: 2 contributions</title>
+      <rect x="548" y="76" width="30" height="98" rx="4" fill="#122946"/>
+      <rect class="bar" x="548" y="159" width="30" height="15" rx="4" fill="url(#blue)" style="animation-delay:180ms"/>
+      <text x="563" y="151" text-anchor="middle" font-size="16" fill="#deefff">2</text>
+    </g>
+    <g>
+      <title>2026-11-07 to 2026-11-13: 7 contributions</title>
+      <rect x="596" y="76" width="30" height="98" rx="4" fill="#122946"/>
+      <rect class="bar" x="596" y="121" width="30" height="53" rx="4" fill="url(#blue)" style="animation-delay:225ms"/>
+      <text x="611" y="113" text-anchor="middle" font-size="16" fill="#deefff">7</text>
+    </g>
+    <g>
+      <title>2026-11-14 to 2026-11-20: 4 contributions</title>
+      <rect x="644" y="76" width="30" height="98" rx="4" fill="#122946"/>
+      <rect class="bar" x="644" y="144" width="30" height="30" rx="4" fill="url(#blue)" style="animation-delay:270ms"/>
+      <text x="659" y="136" text-anchor="middle" font-size="16" fill="#deefff">4</text>
+    </g>
+    <g>
+      <title>2026-11-21 to 2026-11-27: 0 contributions</title>
+      <rect x="692" y="76" width="30" height="98" rx="4" fill="#122946"/>
+      <rect class="bar" x="692" y="174" width="30" height="0" rx="4" fill="url(#blue)" style="animation-delay:315ms"/>
+      
+    </g>
+    <g>
+      <title>2026-11-28 to 2026-12-04: 3 contributions</title>
+      <rect x="740" y="76" width="30" height="98" rx="4" fill="#122946"/>
+      <rect class="bar" x="740" y="151" width="30" height="23" rx="4" fill="url(#blue)" style="animation-delay:360ms"/>
+      <text x="755" y="143" text-anchor="middle" font-size="16" fill="#deefff">3</text>
+    </g>
+    <g>
+      <title>2026-12-05 to 2026-12-11: 13 contributions</title>
+      <rect x="788" y="76" width="30" height="98" rx="4" fill="#122946"/>
+      <rect class="bar" x="788" y="76" width="30" height="98" rx="4" fill="url(#blue)" style="animation-delay:405ms"/>
+      <text x="803" y="68" text-anchor="middle" font-size="16" fill="#deefff">13</text>
+    </g>
+    <g>
+      <title>2026-12-12 to 2026-12-18: 10 contributions</title>
+      <rect x="836" y="76" width="30" height="98" rx="4" fill="#122946"/>
+      <rect class="bar" x="836" y="99" width="30" height="75" rx="4" fill="url(#blue)" style="animation-delay:450ms"/>
+      <text x="851" y="91" text-anchor="middle" font-size="16" fill="#deefff">10</text>
+    </g>
+    <g>
+      <title>2026-12-19 to 2026-12-25: 0 contributions</title>
+      <rect x="884" y="76" width="30" height="98" rx="4" fill="#122946"/>
+      <rect class="bar" x="884" y="174" width="30" height="0" rx="4" fill="url(#blue)" style="animation-delay:495ms"/>
+      
+    </g>
+    <text x="356" y="201" fill="#bad9ff" font-size="17">3 Oct 2026</text>
+    <text x="914" y="201" fill="#bad9ff" font-size="17" text-anchor="end">25 Dec 2026</text>
   </g>
-  <text x="77" y="48" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#b8dfff">Browse all repositories</text>
-  <path d="M906 48L925 29M908 29H925V46" fill="none" stroke="#80c5ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
 </svg>
