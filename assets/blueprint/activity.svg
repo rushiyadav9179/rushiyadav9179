@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="78" viewBox="0 0 960 78" role="img" aria-labelledby="title">
+  <title id="title">Browse my GitHub repositories by recent activity</title>
+  <defs>
+    <pattern id="grid" width="52" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 0L52 26M52 0L0 26" stroke="#184276" fill="none" opacity=".6"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="#0a1b32"/><stop offset=".58" stop-color="#0a1b32"/><stop offset="1" stop-color="#0a1b32" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="960" height="78" rx="8" fill="#0a1b32"/>
+  <rect width="960" height="78" rx="8" fill="url(#grid)"/>
+  <rect width="960" height="78" rx="8" fill="url(#fade)"/>
+  <rect x="1" y="1" width="958" height="76" rx="8" fill="none" stroke="#294d78" stroke-width="2"/>
+  <g transform="translate(27 24)" stroke="#75bdff" fill="none" stroke-width="2.2">
+    <rect width="24" height="28" x="0" y="0" rx="3"/>
+    <path d="M6 6h11M6 11h7M0 21h24M6 24v8l4-2 4 2v-8" fill="#0a1b32"/>
+  </g>
+  <text x="77" y="48" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#b8dfff">Browse all repositories</text>
+  <path d="M906 48L925 29M908 29H925V46" fill="none" stroke="#80c5ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+</svg>

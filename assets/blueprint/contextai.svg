@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="262" viewBox="0 0 360 352" role="img" aria-labelledby="label">
+  <title id="label">ContextAI — Ask questions about PDFs and check the cited passages. TypeScript · Gemini · Supabase</title>
+  <defs>
+  <linearGradient id="back" x2="1" y2=".55">
+    <stop stop-color="#071a34"/><stop offset=".55" stop-color="#061223"/><stop offset="1" stop-color="#081d3b"/>
+  </linearGradient>
+  <linearGradient id="ice" x1="0" y1=".2" x2=".98" y2=".8">
+    <stop stop-color="#4f9dff"/><stop offset=".35" stop-color="#e5f6ff"/><stop offset=".7" stop-color="#6eb6ff"/><stop offset="1" stop-color="#bce5ff"/>
+  </linearGradient>
+  <linearGradient id="glass" x2=".87" y2=".74">
+    <stop stop-color="#0d367b" stop-opacity=".7"/><stop offset=".38" stop-color="#2064c0" stop-opacity=".74"/><stop offset=".7" stop-color="#0c3d8f" stop-opacity=".65"/><stop offset="1" stop-color="#0d2860" stop-opacity=".94"/>
+  </linearGradient>
+  <linearGradient id="front" x2=".8" y2="1">
+    <stop stop-color="#2675e6" stop-opacity=".85"/><stop offset=".45" stop-color="#0a3b85" stop-opacity=".8"/><stop offset="1" stop-color="#061632" stop-opacity=".92"/>
+  </linearGradient>
+  <radialGradient id="light">
+    <stop stop-color="#176aff" stop-opacity=".44"/><stop offset=".75" stop-color="#1056df" stop-opacity=".11"/><stop offset="1" stop-color="#073780" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M0 36V0H36" fill="none" stroke="#347fd9" stroke-width="1.1" opacity=".52"/>
+  </pattern>
+  <pattern id="mesh" width="16" height="16" patternUnits="userSpaceOnUse">
+    <path d="M0 16V0H16" fill="none" stroke="#8ccaff" stroke-width=".7" opacity=".36"/>
+  </pattern>
+  <pattern id="iso" width="80" height="32" patternUnits="userSpaceOnUse">
+    <path d="M0 0L80 32M80 0L0 32" fill="none" stroke="#327bd1" stroke-width=".75" opacity=".45"/>
+  </pattern>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="3.1"/>
+  </filter>
+  <g id="pin">
+    <circle r="6" fill="#449bff" filter="url(#glow)"/><circle r="2.15" fill="#effaff"/>
+  </g>
+  <path id="cross" d="M-5 0H5M0 -5V5" stroke="#81baff" fill="none"/>
+
+    <clipPath id="corners"><rect width="360" height="352" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#corners)">
+    <rect width="360" height="352" fill="#0d1521"/>
+   <rect width="360" height="183" fill="url(#back)"/>
+   <rect width="360" height="183" fill="url(#iso)" opacity=".8"/>
+   <ellipse cx="180" cy="91" rx="177" ry="123" fill="url(#light)"/>
+   <g opacity=".6">
+     <use href="#cross" x="20" y="19"/><use href="#cross" x="340" y="19"/>
+     <use href="#cross" x="20" y="163"/><use href="#cross" x="340" y="163"/>
+   </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path stroke="#5b9bff" stroke-dasharray="4 5" d="M58 130L158 172 277 131M58 130V22M128 156V45" fill="none"/>
+    <g transform="translate(69 41) skewY(-18)">
+      <rect x="0" width="105" height="97" fill="url(#front)" stroke="#91cbff" stroke-width="1.6"/>
+      <rect x="0" width="105" height="97" fill="url(#mesh)"/>
+      <path d="M3 0H105V97" fill="none" stroke="#d8f2ff" stroke-width="1.4"/>
+      <path d="M13 18H53M13 29H91M13 39H84M13 49H91M13 59H58M13 69H69M13 79H45" opacity="0.38" stroke="#a6d8ff" stroke-width="1.8"/>
+      <path d="M13 18H53" stroke="#edfbff" stroke-width="3.8"/>
+      <use href="#pin"/>
+    </g>
+      <g transform="translate(103 55) skewY(-18)">
+      <rect x="0" width="105" height="97" fill="url(#front)" stroke="#91cbff" stroke-width="1.6"/>
+      <rect x="0" width="105" height="97" fill="url(#mesh)"/>
+      <path d="M3 0H105V97" fill="none" stroke="#d8f2ff" stroke-width="1.4"/>
+      <path d="M13 18H53M13 29H91M13 39H84M13 49H91M13 59H58M13 69H69M13 79H45" opacity="0.38" stroke="#a6d8ff" stroke-width="1.8"/>
+      <path d="M13 18H53" stroke="#edfbff" stroke-width="3.8"/>
+      <use href="#pin"/>
+    </g>
+      <g transform="translate(137 69) skewY(-18)">
+      <rect x="0" width="105" height="97" fill="url(#front)" stroke="#91cbff" stroke-width="1.6"/>
+      <rect x="0" width="105" height="97" fill="url(#mesh)"/>
+      <path d="M3 0H105V97" fill="none" stroke="#d8f2ff" stroke-width="1.4"/>
+      <path d="M13 18H53M13 29H91M13 39H84M13 49H91M13 59H58M13 69H69M13 79H45" opacity="0.85" stroke="#a6d8ff" stroke-width="1.8"/>
+      <path d="M13 18H53" stroke="#edfbff" stroke-width="3.8"/>
+      <use href="#pin"/>
+    </g>
+    <g transform="translate(234 113)">
+      <path d="M23 22L51 49" stroke="#225ca8" stroke-width="13" filter="url(#glow)"/>
+      <path d="M23 22L51 49" stroke="#e6f3ff" stroke-width="11"/>
+      <path d="M23 22L51 49" stroke="#1658b1" stroke-width="7"/>
+      <circle r="30" stroke="#2f87ff" fill="#0a2150" stroke-width="10" filter="url(#glow)"/>
+      <circle r="30" stroke="#e6f5ff" fill="#0a2a62" fill-opacity=".85" stroke-width="4.5"/>
+      <circle r="25" stroke="#76bcff" fill="url(#glass)" stroke-width="1.5"/>
+      <path d="M-14 11V-9M-4 10V1M6 8V-15M16 5V-6" stroke="#b5eaff" stroke-width="2"/>
+      <path d="M-18 -11Q-14 -19 -5 -20" fill="none" stroke="#eaf6ff" stroke-width="2.2"/>
+      <use href="#pin" x="-21" y="-21"/>
+    </g>
+  </g>
+    <path d="M0 183H360" stroke="#304c6d"/>
+    <g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+      <text x="19" y="224" fill="#73c0ff" font-size="28.5" font-weight="700" letter-spacing="-.5">ContextAI</text>
+      <path d="M323 220L338 205M324 205H338V219" stroke="#73c0ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="20" y="261" fill="#f1f6ff" font-size="21.5">Ask questions about PDFs<tspan x="20" dy="28">and check the cited passages.</tspan></text>
+      <text x="20" y="329" fill="#acbfd6" font-size="17.6">TypeScript · Gemini · Supabase</text>
+    </g>
+  </g>
+  <rect x=".85" y=".85" width="358.3" height="350.3" rx="10" stroke="#385273" stroke-width="1.7" fill="none"/>
+</svg>

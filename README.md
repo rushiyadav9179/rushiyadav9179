@@ -1,19 +1,59 @@
-# 💫 About Me:
-Passionate MCA student with a strong foundation in full stack web development and problem-solving. Skilled in MERN Stack technologies including MongoDB, Express.js, React.js, and Node.js, along with C++, Java, JavaScript, HTML, CSS, and MySQL. Experienced in developing web applications such as food delivery systems and online test conducting platforms with responsive UI and backend integration. Interested in software development, scalable web applications, and learning modern technologies. Currently seeking internship opportunities and open to collaboration on innovative development projects.
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/blueprint/hero-mobile.svg">
+  <img src="./assets/blueprint/hero.svg" width="100%" alt="Rushikesh Yadav — Full-stack developer working with applied AI. Mumbai, India. Open to internships.">
+</picture>
 
+<p align="center">
+  <a href="https://rushikesh-portfolio-dun-one.vercel.app/"><img src="./assets/blueprint/portfolio.svg" width="18" alt="">&nbsp;<strong>Portfolio&nbsp;↗</strong></a> &emsp;
+  <a href="https://www.linkedin.com/in/rushikesh-yadav-b7353a24b/"><img src="./assets/blueprint/linkedin.svg" width="18" alt="">&nbsp;<strong>LinkedIn&nbsp;↗</strong></a> &emsp;
+  <a href="https://leetcode.com/u/rushi_yadav/"><img src="./assets/blueprint/leetcode.svg" width="18" alt="">&nbsp;<strong>LeetCode&nbsp;↗</strong></a> &emsp;
+  <a href="mailto:rushikeshy545@gmail.com"><img src="./assets/blueprint/email.svg" width="18" alt="">&nbsp;<strong>Email&nbsp;↗</strong></a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/___yaduvanshi__) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rushikesh-yadav-b7353a24b/) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Rushikesh Yadav) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rushikeshy545@gmail.com) 
+I’m an MCA student at **VESIT, Mumbai**. I build full-stack apps in TypeScript and explore how to make search more useful, from finding the right paragraph in a PDF to locating a function in a codebase.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=rushiyadav9179&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=rushiyadav9179&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rushiyadav9179&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Selected projects
 
+<p align="center">
+  <a href="https://github.com/rushiyadav9179/ContextAI"><img src="./assets/blueprint/contextai.svg" width="268" alt="ContextAI — Ask questions about PDFs and check the cited passages. TypeScript, Gemini and Supabase."></a>
+  <a href="https://github.com/rushiyadav9179/ShopNest"><img src="./assets/blueprint/shopnest.svg" width="268" alt="ShopNest — Run a store from checkout to inventory management. React, Node.js and MongoDB."></a>
+  <a href="https://github.com/rushiyadav9179/codemind-ai"><img src="./assets/blueprint/codemind.svg" width="268" alt="CodeMind AI — Find code by describing what it does in plain English. TypeScript, Ollama and pgvector."></a>
+</p>
 
----
-[![](https://komarev.com/ghpvc/?username=rushiyadav9179&icon=0&color=0)](https://visitcount.itsvg.in)
+<details>
+<summary><strong>How the projects work</strong></summary>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **[ContextAI](https://github.com/rushiyadav9179/ContextAI)** retrieves passages with Gemini embeddings and pgvector. A LangGraph step checks relevance before generating an answer, so the app can decline a question when the documents lack evidence.
+- **[ShopNest](https://github.com/rushiyadav9179/ShopNest)** uses React and Redux for the storefront, Express and MongoDB for products and orders, and Razorpay for payments. Role checks separate customer actions from inventory management.
+- **[CodeMind AI](https://github.com/rushiyadav9179/codemind-ai)** is in development. I index functions and classes with local Ollama embeddings so a developer can search by intent and jump to the matching source file.
+
+</details>
+
+## Tech stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Java · TypeScript · JavaScript · SQL |
+| **Web** | React · Tailwind CSS · Node.js · Express · REST APIs |
+| **Data** | PostgreSQL · MongoDB · MySQL · Prisma · Supabase |
+| **Applied AI** | Retrieval-augmented generation (RAG) · Gemini · LangGraph · pgvector · Ollama |
+| **Tools & testing** | Git · Docker · GitHub Actions · Postman · Vitest · Supertest |
+
+<details>
+<summary><strong>Problem solving &amp; certifications</strong></summary>
+
+- **[LeetCode](https://leetcode.com/u/rushi_yadav/)** · 183 problems solved by December 2026, including 61 medium and 3 hard. I practice mainly in Java.
+- **Programming in Java** · NPTEL, IIT Kharagpur · Elite + Silver · 82%
+- **Machine Learning Foundations** · AWS Academy
+- **MCA** · VESIT, Mumbai · Class of 2027 · 9.02/10 CGPA
+
+</details>
+
+<details>
+<summary><strong>Beyond code</strong></summary>
+
+I’ve played football at the national level and represented my district in the Subroto Mukherjee tournament. I served as marketing head for SPICE MCA at VESIT and led a four-person team building TransitOps at the Odoo Hackathon.
+
+</details>
+
+[![GitHub activity — browse my repositories by recent activity](./assets/blueprint/activity.svg)](https://github.com/rushiyadav9179?tab=repositories&sort=updated)
